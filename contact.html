@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <a href="index.html"><img src="images/website logo.png" alt="RBJ Vending Logo" class="logo"></a>
+        <li><a href="products.html" class="border">Products</a></li>
+        <li><a href="contact.html" class="border">Contact Us</a></li>
+    </ul>
+</nav>
+<main>
+    <h1>Contact Us</h1>
+    <form action="contact.php" method="post" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</main>
+<footer>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <a href="https://www.facebook.com/RBJVending" target="_blank"><img src="images/facebook-circular-logo.png" alt="facebook icon"></a>
+    </ul>
+
+    <p>106 W Hefron Street, Washington, IN 47501, United States</p>
+    <p class="number">812.647.5735</p>
+    <p>Copyright &copy; 2026 RBJ Vending LLC- All Rights Reserved.</p>
+</footer>
+</body>
+</html>
